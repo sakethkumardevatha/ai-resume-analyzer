@@ -1,0 +1,10 @@
+streamlit
+fastapi
+uvicorn
+langchain
+langchain-groq
+chromadb
+pypdf
+docx2txt
+python-dotenv
+pydantic
